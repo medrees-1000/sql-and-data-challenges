@@ -23,3 +23,5 @@ SELECT
         ORDER BY salary DESC
     ) AS dept_salary_rank
 FROM employees;
+
+
